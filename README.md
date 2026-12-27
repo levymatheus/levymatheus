@@ -63,6 +63,9 @@ Desenvolvo aplicações web e estudo qualidade de software e testes automatizado
 - Docência de programação e desenvolvimento web no IFRO e SENAC.
 - Orientação de estudantes premiados na Olimpíada Brasileira de Robótica em 2026.
 
+**OBR 2026 · IFRO Campus Guajará-Mirim**<br/>
+Contribuição na preparação e orientação das equipes para a etapa estadual da olimpíada. [Leia a matéria completa no portal do IFRO →](https://portal.ifro.edu.br/guajara-mirim/noticias/article?id=18124)
+
 ## Contato
 
 <p>
