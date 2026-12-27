@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="158" viewBox="0 0 620 158" role="img" aria-labelledby="title"><title id="title">Estoque Lab</title>
+<rect x=".8" y=".8" width="618.4" height="156.4" rx="12" fill="#202126" stroke="#3D3F46" stroke-width="1.6"/>
+<rect x="18" y="18" width="62" height="62" rx="10" fill="#2B2C32" stroke="#3D3F46"/>
+<g transform="translate(31 31) scale(1.5)" fill="none" stroke="#EF7774" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7 12 2.5 21 7v10L12 21.5 3 17V7l9 4.5L21 7M12 11.5v10M7.5 4.75l9 4.5v4.1"/></g>
+<text x="96" y="42" font-size="28" fill="#F0F1F3" font-family="'Segoe UI', Arial, sans-serif" font-weight="700">Estoque Lab</text><text x="96" y="71" font-size="19" fill="#B2B6BE" font-family="'Segoe UI', Arial, sans-serif" >Protótipo local de controle de estoque.</text>
+<path d="M18 95H602" stroke="#3D3F46"/>
+<text x="20" y="130" font-size="18" fill="#CDD0D5" font-family="Consolas, 'Liberation Mono', monospace" >Node.js  ·  SQLite  ·  Testes</text>
+<path d="m567 132 17-17m-10 0h10v10" fill="none" stroke="#EF7774" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
