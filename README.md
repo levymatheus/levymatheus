@@ -65,10 +65,14 @@ Desenvolvo aplicações web e estudo qualidade de software e testes automatizado
 
 ## Contato
 
-- **E-mail:** [levymatheus2025@gmail.com](mailto:levymatheus2025@gmail.com)
-- **WhatsApp:** [(69) 93300-9361](https://wa.me/5569933009361)
-- **LinkedIn:** [Levy Matheus](https://www.linkedin.com/in/levy-matheus-a9781937a/)
-- **Instagram:** [@levymatheus0](https://www.instagram.com/levymatheus0/)
+<p>
+  <a href="mailto:levymatheus2025@gmail.com"><img src="./assets/email.svg" alt="E-mail: levymatheus2025@gmail.com" width="49%" /></a>
+  <a href="https://wa.me/5569933009361"><img src="./assets/whatsapp.svg" alt="WhatsApp: (69) 93300-9361" width="49%" /></a>
+</p>
+<p>
+  <a href="https://www.linkedin.com/in/levy-matheus-a9781937a/"><img src="./assets/linkedin.svg" alt="LinkedIn: Levy Matheus" width="49%" /></a>
+  <a href="https://www.instagram.com/levymatheus0/"><img src="./assets/instagram.svg" alt="Instagram: @levymatheus0" width="49%" /></a>
+</p>
 
 ---
 
