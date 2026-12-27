@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="title desc">
+  <title id="title">Levy Matheus — Engenharia de Computação</title>
+  <desc id="desc">Banner de portfólio em grafite e azul com monograma LM e diagrama de conexão.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101923"/><stop offset="1" stop-color="#0b111b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7aa9ff"/><stop offset="1" stop-color="#55d3dc"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#a9c3ef" stroke-opacity=".07" stroke-width="1"/>
+    </pattern>
+    <clipPath id="frame"><rect x="0" y="0" width="1280" height="320" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1280" height="320" fill="url(#bg)"/>
+    <rect x="830" width="450" height="320" fill="url(#grid)"/>
+    <rect x="0" y="0" width="10" height="320" fill="url(#accent)"/>
+    <path d="M895 52h270v216H895z" fill="#131f2e" fill-opacity=".8" stroke="#42628d" stroke-width="1.4" rx="12"/>
+    <path d="M915 80h-50v48h-28m327-48h38v36h40M915 240h-48v-38h-30m328 38h39v-41h38" stroke="#70a8fa" stroke-opacity=".42" stroke-width="2" fill="none" stroke-linejoin="round"/>
+    <g fill="#69c9da"><circle cx="837" cy="128" r="4"/><circle cx="1242" cy="116" r="4"/><circle cx="837" cy="202" r="4"/><circle cx="1242" cy="199" r="4"/></g>
+    <path d="M949 114v89h52m23 0v-89l40 48 40-48v89" stroke="url(#accent)" stroke-width="11" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="1030" y="239" text-anchor="middle" font-family="Consolas,monospace" font-size="13" fill="#a7b9d5" letter-spacing="3">LM / DEV</text>
+    <rect x="67" y="48" width="34" height="4" rx="2" fill="#65d7db"/>
+    <text x="114" y="55" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#9bb9f0" letter-spacing="2.4">PORTFÓLIO TÉCNICO  /  BRASIL</text>
+    <text x="64" y="140" font-family="Segoe UI,Arial,sans-serif" font-size="69" font-weight="700" fill="#eef5ff" letter-spacing="-2">Levy Matheus</text>
+    <text x="68" y="187" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="500" fill="#a8c5f8">Engenheiro de Computação</text>
+    <path d="M68 213h710" stroke="#526b8d" stroke-opacity=".6"/>
+    <text x="68" y="251" font-family="Segoe UI,Arial,sans-serif" font-size="21" fill="#e0e9f6" font-weight="500">Suporte de TI</text>
+    <circle cx="225" cy="244" r="3.5" fill="#5ed5db"/>
+    <text x="241" y="251" font-family="Segoe UI,Arial,sans-serif" font-size="21" fill="#e0e9f6" font-weight="500">Infraestrutura</text>
+    <circle cx="404" cy="244" r="3.5" fill="#5ed5db"/>
+    <text x="420" y="251" font-family="Segoe UI,Arial,sans-serif" font-size="21" fill="#e0e9f6" font-weight="500">Desenvolvimento de Software</text>
+  </g>
+  <rect x=".7" y=".7" width="1278.6" height="318.6" rx="24" stroke="#466482" stroke-opacity=".68" stroke-width="1.4" fill="none"/>
+</svg>
